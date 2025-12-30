@@ -11,8 +11,8 @@ import { Footer } from "@/components/layout/Footer";
 import { constructMetadata } from "@/lib/site-config";
 
 export const metadata = constructMetadata({
-  title: "avi.portfolio",
-  description: "building things. breaking things.",
+  title: "Raunak Kumar Singh — Java Developer",
+  description: "Java Developer, Building and exploring in tech",
 });
 
 export const revalidate = 60;

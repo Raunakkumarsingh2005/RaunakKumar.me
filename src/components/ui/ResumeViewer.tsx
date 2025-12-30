@@ -15,7 +15,18 @@ export default function ResumeViewer() {
     return url;
   };
 
+  const getDownloadUrl = (url: string) => {
+    if (url.includes("drive.google.com")) {
+      const fileId = url.match(/\/d\/([a-zA-Z0-9-_]+)/)?.[1];
+      if (fileId) {
+        return `https://drive.google.com/uc?export=download&id=${fileId}`;
+      }
+    }
+    return url;
+  };
+
   const embedUrl = getEmbedUrl(RESUME_URL);
+  const downloadUrl = getDownloadUrl(RESUME_URL);
 
   return (
     <Container className="space-y-8">
@@ -45,9 +56,8 @@ export default function ResumeViewer() {
           </a>
 
           <a
-            href={RESUME_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={downloadUrl}
+            download="Raunak_Kumar_Singh_Resume.pdf"
             tabIndex={-1}
           >
             <Button

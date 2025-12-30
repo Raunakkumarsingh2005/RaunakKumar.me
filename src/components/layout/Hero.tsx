@@ -27,24 +27,6 @@ export function Hero() {
           <nav className="flex items-center gap-4 text-sm">
             <nav className="flex items-center gap-4 text-sm">
               <Link
-                href="/stuffs"
-                className="hover:text-primary transition-colors underline decoration-wavy underline-offset-4 lowercase"
-              >
-                /stuffs
-              </Link>
-              <Link
-                href="/gist"
-                className="hover:text-primary transition-colors underline decoration-wavy underline-offset-4 lowercase"
-              >
-                /gist
-              </Link>
-              <Link
-                href="/what"
-                className="hover:text-primary transition-colors underline decoration-wavy underline-offset-4 lowercase"
-              >
-                /what
-              </Link>
-              <Link
                 href="/contact"
                 className="hover:text-primary transition-colors underline decoration-wavy underline-offset-4 lowercase"
               >
@@ -76,7 +58,7 @@ export function Hero() {
           >
             <Image
               src="/avatar/avatar-full.png"
-              alt="avi"
+              alt="Raunak"
               fill
               className="object-cover"
               priority
@@ -98,20 +80,13 @@ export function Hero() {
         >
           <div className="flex items-center gap-3 mb-3">
             <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-foreground">
-              Shahriar Avi
+              Raunak Kumar Singh
             </h1>
             <Leaf className="w-5 h-5 text-success fill-success/10 -rotate-12" />
           </div>
 
           <div className="text-base md:text-lg text-muted-foreground mb-3 flex flex-wrap items-center gap-2">
-            <span>building things</span>
-            <a
-              href="https://byontriq.xyz"
-              target="_blank"
-              className="wavy-underline font-semibold text-primary hover:text-primary/80 transition-colors"
-            >
-              @Byontriq
-            </a>
+            <span>Java Developer, Building and exploring in tech</span>
           </div>
 
           <div className="mb-6 mt-2">
@@ -119,12 +94,7 @@ export function Hero() {
           </div>
 
           <p className="text-sm md:text-base text-muted-foreground max-w-2xl leading-relaxed mb-8">
-            A code <span className="highlight-text">alchemist ⚗️</span> building
-            things and turning ideas into products.
-            I make apps, websites and extensions,{" "}
-            <span className="highlight-text">experiment a lot</span>, break
-            stuff on purpose and ship what’s{" "}
-            <span className="highlight-text">actually useful</span>.
+            A <span className="highlight-text">Java Developer</span> passionate about building things and exploring new technologies. I love to <span className="highlight-text">learn</span>, experiment, and create solutions that <span className="highlight-text">make a difference</span>.
           </p>
 
           <div className="flex flex-wrap items-center gap-5">

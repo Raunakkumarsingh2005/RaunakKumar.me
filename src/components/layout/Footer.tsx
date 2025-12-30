@@ -149,7 +149,7 @@ export function Footer() {
 
           <div className="flex items-center gap-6 mt-2">
             <a
-              href="mailto:avilovesburger@gmail.com"
+              href="mailto:kumarsinghraunak27@gmail.com"
               className="group flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
             >
               <Mail className="w-4 h-4 transition-transform group-hover:-translate-y-0.5" />

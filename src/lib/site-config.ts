@@ -4,17 +4,17 @@ import { Metadata } from "next";
 // 1. BASE CONFIGURATION
 // =================================================================================
 
-const BASE_URL = process.env.NEXT_PUBLIC_URL || "https://avi.byontriq.xyz";
+const BASE_URL = process.env.NEXT_PUBLIC_URL || "https://raunakkumar.me";
 
 export const siteConfig = {
-  name: "avi",
-  username: "shahriaravi_",
-  description: "code alchemist ⚗️ building things. turning ideas into products. founder @byontriq",
+  name: "Raunak Kumar Singh",
+  username: "raunakkumar_27",
+  description: "Java Developer, Building and exploring in tech",
   url: BASE_URL,
   ogImage: "/og-image.png?v1",
   links: {
-    twitter: "https://twitter.com/shahriaravi_",
-    github: "https://github.com/shahriaravi",
+    twitter: "https://x.com/RaunakKumar_27",
+    github: "https://github.com/Raunakkumarsingh2005",
   },
 };
 
@@ -31,10 +31,10 @@ interface MetadataProps {
 }
 
 export function constructMetadata({
-  title = "avi — code alchemist ⚗️",
+  title = "Raunak Kumar Singh — Java Developer",
   description = siteConfig.description,
   image = siteConfig.ogImage,
-  icons = "/favicon.ico",
+  icons = "/favicon.ico?v=2",
   noIndex = false,
 }: MetadataProps = {}): Metadata {
   return {
@@ -50,7 +50,7 @@ export function constructMetadata({
       title,
       description,
       url: siteConfig.url,
-      siteName: "avi.portfolio",
+      siteName: "Raunak's Portfolio",
       locale: "en_US",
       type: "website",
       images: [
@@ -69,7 +69,7 @@ export function constructMetadata({
       title,
       description,
       images: [image],
-      creator: "@shahriaravi_",
+      creator: "@RaunakKumar_27",
     },
 
     // 4. Icons
