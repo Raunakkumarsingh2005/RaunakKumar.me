@@ -11,7 +11,7 @@ export const siteConfig = {
   username: "raunakkumar_27",
   description: "Java Developer, Building and exploring in tech",
   url: BASE_URL,
-  ogImage: "/og-image.png?v1",
+  ogImage: "/og-image.png?v2",
   links: {
     twitter: "https://x.com/RaunakKumar_27",
     github: "https://github.com/Raunakkumarsingh2005",
