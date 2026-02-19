@@ -153,6 +153,13 @@ export const EDUCATION: EducationItem[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    name: "Nudge",
+    tagline: "AI-powered meeting intelligence platform built using Spring AI.",
+    url: "https://nudge.raunakkumar.me",
+    repo: "https://github.com/Raunakkumarsingh2005/nudge",
+    image: "/images/projects/Nudge cover.png",
+  },
+  {
     name: "FinFlow",
     tagline: "Cloud-native microservices banking system with Kafka, Keycloak & Kubernetes.",
     url: "https://www.postman.com/flight-explorer-96510814/workspace/portfolio/collection/37965721-f7b4d086-f10e-4b14-a874-ba3d0af5465d?action=share&source=copy-link&creator=37965721",
